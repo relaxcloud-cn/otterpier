@@ -5,7 +5,7 @@
 | The problem | The app | Platforms | What is free |
 | --- | --- | --- | --- |
 | Your phone or computer dies with your photos on it | [ArmoredVehicle](https://www.otterpier.com/en/armoredvehicle/) | Windows, macOS, Android | Scheduled backup to your own NAS or server, with no storage limit |
-| The file is on a drive that isn't plugged in | [OtterSeek](https://www.otterpier.com/en/otterseek/) | Windows, macOS | Search names and paths offline, plus text inside PDF and Office files |
+| The file is on a drive that isn't plugged in | [OtterSeek](https://www.otterpier.com/en/otterseek/) | Windows, macOS | Disk catalog with offline search, plus text inside PDF and Office files |
 | Work stops when you close the lid or lock the screen | [OtterWake](https://www.otterpier.com/en/otterwake/) | macOS, Windows | Keeps running with the Mac lid closed or Windows locked, and stops on low battery |
 
 The Mac apps need Apple silicon, the Windows apps are x64, and the Android app needs an ARM64 phone with Android 10 or later.
@@ -20,14 +20,14 @@ The Mac apps need Apple silicon, the Windows apps are x64, and the Android app n
 
 Guide: [How to back up Android photos to a NAS over SMB](https://www.otterpier.com/en/guides/android-backup-to-nas/)
 
-## OtterSeek: find which unplugged drive a file is on
+## OtterSeek: a free disk catalog that finds which unplugged drive a file is on
 
 ![Searching an offline drive in OtterSeek](images/otterseek.en.webp)
 
-- Connect and index each drive once. After that, file names, drive and folder stay searchable with the drive unplugged.
+- Connect and index each drive once. After that, file names, drive and folder stay searchable with the drive unplugged. There is no limit on drives or files.
 - Save offline previews in advance. Opening the original still needs the drive.
 
-Guide: [Find files on an offline hard drive](https://www.otterpier.com/en/guides/search-offline-hard-drives/)
+Guide: [How to find a file on an unplugged external drive, with disk catalog software compared](https://www.otterpier.com/en/guides/search-offline-hard-drives/)
 
 ## OtterWake: close the lid or lock the screen, and work continues
 

@@ -1,6 +1,6 @@
 <p align="center"><img src="images/mark.svg" width="96" alt="OtterPier"></p>
 <h1 align="center">OtterPier 水獭码头</h1>
-<p align="center">三款解决具体麻烦的小工具：备份、找文件、让电脑别睡。<br><a href="README.en.md">English</a> · <a href="https://www.otterpier.com/">官网</a> · <a href="https://www.otterpier.com/downloads/">下载</a> · <a href="https://www.otterpier.com/guides/">使用指南</a></p>
+<p align="center">三款解决具体麻烦的小工具：备份、找文件、让电脑别睡。<br><a href="README.en.md">English</a> · <a href="https://www.otterpier.com/">官网</a> · <a href="https://otterpier.relaxcloud.cn/">国内站</a> · <a href="https://www.otterpier.com/downloads/">下载</a> · <a href="https://www.otterpier.com/guides/">使用指南</a></p>
 
 | 你遇到的麻烦 | 用哪款 | 支持平台 | 免费能做什么 |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ macOS 版需要 Apple 芯片，Windows 版为 x64，Android 版需要 Android 10
 
 ## 下载和安装
 
-安装包只在[官网下载页](https://www.otterpier.com/downloads/)提供，同页有 [SHA-256 校验值](https://www.otterpier.com/downloads/SHA256SUMS.txt)和[版本说明](https://www.otterpier.com/changelog/)。
+安装包只在[官网下载页](https://www.otterpier.com/downloads/)和[国内站下载页](https://otterpier.relaxcloud.cn/downloads/)提供，两处文件相同。国内打开官网较慢时请用国内站。官网下载页有 [SHA-256 校验值](https://www.otterpier.com/downloads/SHA256SUMS.txt)和[版本说明](https://www.otterpier.com/changelog/)。
 
 目前 macOS 包尚未经过 Apple 公证，Windows 包尚未签名，首次打开时系统会提醒。Mac 上先双击一次，再到「系统设置 → 隐私与安全」点「仍要打开」；Windows 上点「更多信息 → 仍要运行」。Android 包已签名。
 
